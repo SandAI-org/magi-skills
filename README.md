@@ -22,16 +22,10 @@ The default **advanced mode** plans action, camera movement, timing, and sound. 
 
 ## Installation
 
-From the root of your local checkout, list the skills the installer can discover:
+Run this from the project where you want to use the skill.
 
 ```sh
-npx skills add . --list
-```
-
-From the project where you want to use the skill, substitute the absolute path to your checkout and run:
-
-```sh
-npx skills add /path/to/magi-skills --skill magi2-prompt-guide-skill
+npx skills add SandAI-org/magi-skills
 ```
 
 Select your agent when prompted, then try the shop-window request above.

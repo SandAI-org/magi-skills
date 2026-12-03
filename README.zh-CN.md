@@ -22,16 +22,10 @@
 
 ## 安装
 
-先在本地仓库根目录列出安装器能识别的技能：
+在要使用技能的项目目录中运行以下命令。
 
 ```sh
-npx skills add . --list
-```
-
-然后进入要使用技能的项目，把下面的路径替换为本地仓库的实际绝对路径，运行：
-
-```sh
-npx skills add /path/to/magi-skills --skill magi2-prompt-guide-skill
+npx skills add SandAI-org/magi-skills
 ```
 
 按提示选择 Agent，再把上面的橱窗需求发给它。
